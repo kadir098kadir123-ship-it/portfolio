@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f5f5f4"/>
+  <rect x="340" y="120" width="50" height="70" rx="3" fill="#d6d3d1" transform="rotate(-8 365 155)"/>
+  <rect x="370" y="115" width="50" height="70" rx="3" fill="#c4b5a8"/>
+  <rect x="400" y="120" width="50" height="70" rx="3" fill="#d6d3d1" transform="rotate(8 425 155)"/>
+  <circle cx="395" cy="225" r="4" fill="#a8a29e"/>
+  <circle cx="410" cy="225" r="4" fill="#a8a29e"/>
+  <circle cx="425" cy="225" r="4" fill="#a8a29e"/>
+  <text x="400" y="280" text-anchor="middle" font-family="system-ui" font-size="14" fill="#a8a29e" font-weight="300" letter-spacing="2">KITAP KULÜBÜ</text>
+</svg>

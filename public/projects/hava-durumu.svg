@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f5f5f4"/>
+  <circle cx="370" cy="160" r="35" fill="#d6d3d1"/>
+  <path d="M410 170 Q430 130 460 160 Q480 140 500 160 Q520 140 530 165 Q540 155 545 170 Z" fill="#c4b5a8"/>
+  <line x1="360" y1="230" x2="360" y2="260" stroke="#d6d3d1" stroke-width="2"/>
+  <line x1="390" y1="240" x2="390" y2="265" stroke="#d6d3d1" stroke-width="2"/>
+  <line x1="420" y1="225" x2="420" y2="255" stroke="#d6d3d1" stroke-width="2"/>
+  <line x1="450" y1="235" x2="450" y2="260" stroke="#d6d3d1" stroke-width="2"/>
+  <text x="400" y="310" text-anchor="middle" font-family="system-ui" font-size="14" fill="#a8a29e" font-weight="300" letter-spacing="2">HAVA DURUMU</text>
+</svg>

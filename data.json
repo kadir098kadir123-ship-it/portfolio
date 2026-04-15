@@ -1,0 +1,87 @@
+{
+  "name": "Elif",
+  "surname": "Yılmaz",
+  "title": "Full-Stack Geliştirici & UI Tasarımcı",
+  "location": "İstanbul, Türkiye",
+  "email": "elif.yilmaz@mail.com",
+  "github": "https://github.com/elifyilmaz",
+  "linkedin": "https://linkedin.com/in/elifyilmaz",
+  "profileImage": "https://www.hafta.com.tr/storage/files/images/2023/08/29/genel-gorsel-cFiI_cover.jpg",
+  "about": "Merhaba! Ben Elif. İstanbul Teknik Üniversitesi Bilgisayar Mühendisliği mezunuyum. Yaklaşık 5 yıldır web teknolojileri üzerine çalışıyorum. Kullanıcı odaklı, temiz ve sürdürülebilir arayüzler tasarlamayı seviyorum. Boş zamanlarımda açık kaynak projelere katkıda bulunuyor, teknik blog yazıları yazıyor ve topluluk etkinliklerinde konuşmacı olarak yer alıyorum.",
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Prisma"
+      ]
+    },
+    {
+      "category": "Tasarım",
+      "items": [
+        "Figma",
+        "Adobe XD",
+        "UI/UX Prensipleri"
+      ]
+    },
+    {
+      "category": "Araçlar",
+      "items": [
+        "Git",
+        "Docker",
+        "Vercel",
+        "VS Code"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Kitap Kulübü",
+      "description": "Kitapseverlerin bir araya gelip okudukları kitapları paylaşabildiği, yorum yapabildiği ve okuma listeleri oluşturabildiği sosyal bir platform.",
+      "tech": [
+        "Next.js",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "link": "https://github.com/elifyilmaz/kitap-kulubu",
+      "image": "/projects/kitap-kulubu.svg"
+    },
+    {
+      "title": "Hava Durumu App",
+      "description": "Anlık hava durumu verilerini harita üzerinde gösteren, minimalist arayüzlü bir mobil-uyumlu web uygulaması.",
+      "tech": [
+        "React",
+        "OpenWeather API",
+        "Tailwind CSS"
+      ],
+      "link": "https://github.com/elifyilmaz/hava-durumu",
+      "image": "/projects/hava-durumu.svg"
+    },
+    {
+      "title": "Portfolyo Oluşturucu",
+      "description": "Geliştiricilerin sürükle-bırak yöntemiyle kişisel portfolyo sayfası oluşturmasını sağlayan bir no-code araç.",
+      "tech": [
+        "TypeScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "link": "https://github.com/elifyilmaz/portfolyo-olusturucu",
+      "image": "/projects/portfolyo-olusturucu.svg"
+    }
+  ],
+  "contact": {
+    "heading": "İletişime Geçin",
+    "description": "Bir proje fikriniz mi var? Birlikte çalışmak ister misiniz? Ya da sadece merhaba demek mi istiyorsunuz? Aşağıdaki bağlantılardan bana ulaşabilirsiniz."
+  }
+}
